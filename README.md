@@ -2,7 +2,7 @@
 
 Spelling Bee Practice is a standalone web app for studying the 400 words on the 2027 School Competition List. It runs entirely in the browser: the word list, styles, and scripts are bundled in a single HTML file, so it works offline after the page loads.
 
-Use Practice to hear each word, hide or reveal the spelling, type a guess, and mark words as mastered. Speech playback supports normal and slow speeds, and an optional check can ignore accent marks. Word List lets you search, filter by All / Unmastered / Mastered, copy those lists, and jump back into practice. Progress stays on the device in the browser.
+Use Practice to hear each word, hear its meaning, hide or reveal the spelling, type a guess, and mark words as mastered or challenging. Challenging Only lets you loop through difficult words with Previous and Next. Speech playback supports normal and slow speeds, and an optional check can ignore accent marks. Word List lets you search, filter by All / Unmastered / Mastered / Challenging, copy mastered lists, and jump back into practice. Progress stays on the device in the browser.
 
 ## Live app
 
